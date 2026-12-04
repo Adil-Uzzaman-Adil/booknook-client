@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: caramellatte --default, coffee;
+}
+
+h1, h2, h3, .card-title { font-family: var(--font-heading), serif; }
+html { scroll-behavior: smooth; }
