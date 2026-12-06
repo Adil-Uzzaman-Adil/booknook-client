@@ -54,7 +54,7 @@ export default function Navbar() {
             </ul>
           </div>
           <Link href="/" className="flex items-center gap-2 text-2xl font-bold" style={{ fontFamily: "var(--font-heading)" }}>
-            <Image src="/logo.png" alt="BookNook logo" width={36} height={36} priority />
+            <Image src="/logo.jpg" alt="BookNook logo" width={36} height={36} priority />
             BookNook
           </Link>
         </div>
